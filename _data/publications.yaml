@@ -7,6 +7,7 @@ papers:
     title: "LeNS-JEPA: Robust Latent World Models via Learned Nuisance Separation"
     authors: "<b>Minsun Lee</b>, Gwangyeol Yu, <a href=\"https://jh-jeong.github.io/\" target=\"_blank\">Jongheon Jeong</a>"
     venue: "Under Review"
+    thumbnail: "/assets/publications/lens-jepa.png"
 
   - tag: "P1"
     title: "Robust Finetuning from Generative Representations via Nuisance extended Information Bottleneck"
