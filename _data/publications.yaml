@@ -3,6 +3,11 @@
 # thumbnail을 지정하면 왼쪽에 대표 이미지가 함께 표시됩니다.
 papers:
 
+  - tag: "P2"
+    title: "LeNS-JEPA: Robust Latent World Models via Learned Nuisance Separation"
+    authors: "<b>Minsun Lee</b>, Gwangyeol Yu, <a href=\"https://jh-jeong.github.io/\" target=\"_blank\">Jongheon Jeong</a>"
+    venue: "Under Review"
+
   - tag: "P1"
     title: "Robust Finetuning from Generative Representations via Nuisance extended Information Bottleneck"
     authors: "<b>Minsun Lee</b>, Gwangyeol Yu, <a href=\"https://yunpal.github.io/\" target=\"_blank\">Yunhun Nam</a>, <a href=\"https://alinlab.kaist.ac.kr/shin.html\" target=\"_blank\">Jinwoo Shin</a>, <a href=\"https://jh-jeong.github.io/\" target=\"_blank\">Jongheon Jeong</a>"
