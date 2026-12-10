@@ -15,7 +15,7 @@ papers:
     authors: "<b>Minsun Lee</b>, Gwangyeol Yu, <a href=\"https://yunpal.github.io/\" target=\"_blank\">Yunhun Nam</a>, <a href=\"https://alinlab.kaist.ac.kr/shin.html\" target=\"_blank\">Jinwoo Shin</a>, <a href=\"https://jh-jeong.github.io/\" target=\"_blank\">Jongheon Jeong</a>"
     venue: "Under Review"
     paper_pdf: "/assets/publications/Robust_Finetuning_from_Generative_Representations_via_Nuisance_extended_Information_Bottleneck.pdf"
-    thumbnail: "/assets/publications/mainfigure.png"
+    thumbnail: "/assets/publications/nvib_method.png"
 
   - tag: "Poster"
     title: "Pipe Production Process Schedule Optimization: Using EDA Method & Data Prediction"
