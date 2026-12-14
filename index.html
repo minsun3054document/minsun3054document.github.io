@@ -85,7 +85,6 @@ title: Home
           </div>
           {% if proj.subtitle %}<p><b><i>{{ proj.subtitle }}</i></b></p>{% endif %}
           {% if proj.paper_title %}<p>{{ proj.paper_title }}</p>{% endif %}
-          {% if proj.authors %}<p>{{ proj.authors }}</p>{% endif %}
           <div class="paper-buttons">
             {% if proj.poster %}
               <a class="button" href="{{ proj.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
