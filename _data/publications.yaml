@@ -3,36 +3,38 @@
 # thumbnail을 지정하면 왼쪽에 대표 이미지가 함께 표시됩니다.
 papers:
 
-  - tag: "P2"
+  - tag: "1"
     title: "LeNS-JEPA: Robust Latent World Models via Learned Nuisance Separation"
     authors: "<b>Minsun Lee</b>, Gwangyeol Yu, <a href=\"https://jh-jeong.github.io/\" target=\"_blank\">Jongheon Jeong</a>"
-    venue: "Submitted to CVPR"
+    venue: "Under review at CVPR 2027"
     paper_pdf: "/assets/publications/LeNS-JEPA.pdf"
     thumbnail: "/assets/publications/lens-jepa.png"
 
-  - tag: "P1"
-    title: "Robust Finetuning from Generative Representations via Nuisance extended Information Bottleneck"
+  - tag: "2"
+    title: "Robust Fine-tuning from Generative Representations via Nuisance-extended Information Bottleneck"
     authors: "<b>Minsun Lee</b>, Gwangyeol Yu, <a href=\"https://yunpal.github.io/\" target=\"_blank\">Yunhun Nam</a>, <a href=\"https://alinlab.kaist.ac.kr/shin.html\" target=\"_blank\">Jinwoo Shin</a>, <a href=\"https://jh-jeong.github.io/\" target=\"_blank\">Jongheon Jeong</a>"
-    venue: "Submitted to EAAI"
+    venue: "Under review at Engineering Applications of Artificial Intelligence (EAAI)"
     paper_pdf: "/assets/publications/Robust_Finetuning_from_Generative_Representations_via_Nuisance_extended_Information_Bottleneck.pdf"
     thumbnail: "/assets/publications/nvib_method.png"
 
 projects:
 
-  - title: "Samsung Life Insurance LIFENOLOGY LAB (3rd Cohort)"
-    authors: "Industry-Academic Collaboration Program"
-    venue: "Apr. 2026 – Sep. 2026"
+  - title: "Samsung Life Insurance LIFENOLOGY LAB"
+    subtitle: "Industry-Academic Collaboration Program (3rd Cohort)"
+    time: "Apr. 2026 – Sep. 2026"
 
-  - tag: "P1"
-    title: "Pipe Production Process Schedule Optimization: Using EDA Method & Data Prediction"
+  - title: "Schedule Optimization for Pipe Manufacturing"
+    subtitle: "Korean Society for Industrial and Applied Mathematics (KSIAM) 2024 (Poster)"
+    time: "Aug. 2024 – Dec. 2024"
+    paper_title: "Pipe Production Process Schedule Optimization: Using EDA Method & Data Prediction"
     authors: "Bonggi Jeong, Gyewan Kim, Yongmin Kim, Youngrok Park, <b>Minsun Lee</b>, Heesu Jeong, Yoonsuk Hyun"
-    venue: "KSIAM 2024 (Poster)"
     poster: "/assets/publications/Pipe_Poster_241208.png"
     thumbnail: "/assets/publications/pipe_figure.png"
 
-  - tag: "P2"
-    title: "LPI: Locational Persistent Image — Wafer Defect Pattern Recognition based on Topological Data Analysis"
+  - title: "Location-Aware Wafer Defect Pattern Recognition"
+    subtitle: "Korean Society for Industrial and Applied Mathematics (KSIAM) 2023 (Poster)"
+    time: "Jul. 2023 – Nov. 2023"
+    paper_title: "LPI: Locational Persistent Image — Wafer Defect Pattern Recognition based on Topological Data Analysis"
     authors: "Miyoung Kim, Gyewan Kim, Sanghyun Park, Heesu Jeong, <b>Minsun Lee</b>, <a href=\"https://sites.google.com/view/scko/home?authuser=0\" target=\"_blank\">Seungchan Ko</a>"
-    venue: "KSIAM 2023 (Poster)"
     poster: "/assets/publications/LPI_Poster.png"
     thumbnail: "/assets/publications/LPI_figure.png"
