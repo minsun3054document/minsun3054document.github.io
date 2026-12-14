@@ -1,21 +1,28 @@
 # category: "work" 항목은 타임라인 왼쪽, "school" 항목은 오른쪽에 표시됩니다.
 experiences:
 
-- place: "Inha University, MILab"
-  time: "Mar. 2023 - Feb. 2024"
+- place: "Inha University, Mathematical Intelligence Lab (MILab)"
+  time: "Mar. 2023 - Feb. 2025"
   title: "Undergraduate Researcher"
-  subtitle: "Scientific computing and machine learning research <br/> Advisor: Prof. Yoonsuk Hyun and <a href=\"https://sites.google.com/view/scko/home?authuser=0\" target=\"_blank\">Prof. Seungchan Ko</a>"
+  subtitle: "Advisors: Prof. Yoonsuk Hyun and <a href=\"https://sites.google.com/view/scko/home?authuser=0\" target=\"_blank\">Prof. Seungchan Ko</a>"
   category: "work"
 
 - place: "Korea Institute of Science and Technology (KIST)"
   time: "Dec. 2023 - Jun. 2024"
-  title: "Research Intern"
-  subtitle: "Brain Science Institute (BSI) <br/> Advisor: Dr. Changhyuk Lee"
+  title: "Research Intern, Brain Science Institute (BSI)"
+  subtitle: "Advisor: Dr. Changhyuk Lee"
   category: "work"
 
-- place: "Samsung Life Lifenology Lab"
-  time: "Apr. 2026 - Sep. 2026"
-  title: "Participant, 3rd Cohort"
+- place: "Korea University, Trustworthy AI Lab (TAIL)"
+  time: "Jan. 2025 - Aug. 2025"
+  title: "Undergraduate Research Intern"
+  subtitle: "Advisor: <a href=\"https://jh-jeong.github.io/\" target=\"_blank\">Prof. Jongheon Jeong</a>"
+  category: "work"
+
+- place: "Korea University, Trustworthy AI Lab (TAIL)"
+  time: "Sep. 2025 - Present"
+  title: "M.S. Student"
+  subtitle: "Advisor: <a href=\"https://jh-jeong.github.io/\" target=\"_blank\">Prof. Jongheon Jeong</a>"
   category: "work"
 
 - place: "Inha University"
