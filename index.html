@@ -32,7 +32,7 @@ title: Home
         {% endif %}
           <p class="title"><b>{% if paper.tag %}[{{ paper.tag }}] {% endif %}{{ paper.title }}</b></p>
           <p>{{ paper.authors }}</p>
-          {% if paper.venue %}<p><b><i>{{ paper.venue }}</i></b></p>{% endif %}
+          {% if paper.venue %}<p><i>{{ paper.venue }}</i></p>{% endif %}
           <div class="paper-buttons">
             {% if paper.paper_pdf %}
               <a class="button" href="{{ paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
@@ -83,7 +83,7 @@ title: Home
             <div class="eight columns"><p class="title"><b>{{ proj.title }}</b></p></div>
             {% if proj.time %}<div class="four columns" style="text-align: right;"><p><b>{{ proj.time }}</b></p></div>{% endif %}
           </div>
-          {% if proj.subtitle %}<p><b><i>{{ proj.subtitle }}</i></b></p>{% endif %}
+          {% if proj.subtitle %}<p><i>{{ proj.subtitle }}</i></p>{% endif %}
           {% if proj.paper_title %}<p>{{ proj.paper_title }}</p>{% endif %}
           <div class="paper-buttons">
             {% if proj.poster %}
