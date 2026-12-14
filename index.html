@@ -64,6 +64,51 @@ title: Home
   {% endfor %}
 </div>
 
+<!-- ========== RESEARCH PROJECTS ========== -->
+<div class="docs-section" id="projects">
+  <h4>Research Projects</h4>
+
+  {% for paper in site.data.publications.projects %}
+    <div class="paper">
+      <div class="row">
+        {% if paper.thumbnail %}
+        <div class="three columns">
+          <img src="{{ paper.thumbnail | prepend: site.baseurl }}" class="u-max-full-width" />
+        </div>
+        <div class="nine columns">
+        {% else %}
+        <div class="twelve columns">
+        {% endif %}
+          <p class="title"><b>{% if paper.tag %}[{{ paper.tag }}] {% endif %}{{ paper.title }}</b></p>
+          <p>{{ paper.authors }}</p>
+          {% if paper.venue %}<p><i>{{ paper.venue }}</i></p>{% endif %}
+          <div class="paper-buttons">
+            {% if paper.paper_pdf %}
+              <a class="button" href="{{ paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
+            {% endif %}
+
+            {% if paper.slides %}
+              <a class="button" href="{{ paper.slides | prepend: site.baseurl }}" target="_blank">Slides</a>
+            {% endif %}
+
+            {% if paper.poster %}
+              <a class="button" href="{{ paper.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
+            {% endif %}
+
+            {% if paper.video %}
+              <a class="button" href="{{ paper.video }}" target="_blank">Video</a>
+            {% endif %}
+
+            {% if paper.code %}
+              <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
 <!-- ========== PROJECTS (alternate, thumbnail-based; unused) ==========
 <div class="docs-section" id="projects-thumbnails">
   <h4>Projects</h4>
